@@ -100,31 +100,31 @@ The projects below are independent cybersecurity tools developed and maintained 
 
 **Python-Based Security Monitoring & Threat Detection**
 
-A Python-based security monitoring and investigation toolkit that ingests, validates, and normalises security events; detects suspicious authentication, network, and DNS activity; correlates related events; and generates structured investigation reports with heuristic risk assessments and MITRE ATT&CK mappings.
+A Python-based security monitoring and investigation toolkit that processes security events, detects suspicious authentication, network and DNS activity, and provides event-level alert provenance, investigation correlation, explainable risk scoring, and structured reporting. It also includes labelled synthetic evaluation capabilities with event-level detection metrics and MITRE ATT&CK mappings.
 
 **Areas covered**
-- Security event ingestion, validation, and normalisation.
-- Authentication, network, and DNS threat-detection heuristics.
-- Cross-event correlation, structured alerts, and risk assessment.
-- MITRE ATT&CK mappings and JSON/HTML investigation reporting.
+- Security event ingestion, validation, normalisation, and provenance tracking.
+- Authentication, network, and DNS detection with event-level alert traceability.
+- Investigation correlation, configurable correlation windows, and explainable risk scoring.
+- Labelled synthetic evaluation, MITRE ATT&CK mappings, and structured JSON/HTML reporting.
 
-[View SOC Sentinel repository](https://github.com/Hritam06/soc-sentinel) · [V2.0.0 release](https://github.com/Hritam06/soc-sentinel/releases/tag/v2.0.0)
+[View SOC Sentinel repository](https://github.com/Hritam06/soc-sentinel) · [V3.0.0 release](https://github.com/Hritam06/soc-sentinel/releases/tag/v3.0.0)
 
 ### KASEVRA
 
 **Digital Forensics & Evidence Integrity Toolkit**
 
-An offline-first Python digital evidence toolkit supporting file-level evidence acquisition, SHA-256 integrity verification, baseline comparison, Ed25519 digital signatures, and hash-linked chain-of-custody records, with structured JSON and HTML reporting.
+An offline-first Python digital evidence and forensic integrity toolkit supporting advanced evidence acquisition, versioned evidence manifests, independent offline verification, chain-of-custody management, forensic baseline comparison, timeline reconstruction, Merkle-tree verification, secure evidence storage, cryptographic key management, evidence packaging, and case management.
 
 **Areas covered**
-- File-level evidence acquisition and SHA-256 manifest generation.
-- Independent integrity verification and baseline comparison.
-- Ed25519 digital signatures and hash-linked chain-of-custody records.
-- Structured JSON and HTML reporting.
+- Advanced evidence acquisition and versioned V2/V3 manifests.
+- Independent offline verification and forensic baseline comparison.
+- Hash-linked custody management, timeline reconstruction, and Merkle-tree verification.
+- Secure evidence storage, cryptographic key management, evidence packaging, and forensic case reporting.
 
-[View KASEVRA repository](https://github.com/Hritam06/kasevra) · [V2.0.0 release](https://github.com/Hritam06/kasevra/releases/tag/v2.0.0)
+[View KASEVRA repository](https://github.com/Hritam06/kasevra) · [V3.0.0 release](https://github.com/Hritam06/kasevra/releases/tag/v3.0.0)
 
-> **Project scope:** These are independent projects. SOC Sentinel produces heuristic investigative signals that require analyst validation. KASEVRA supports file-level evidence integrity workflows; its hashes, signatures, and custody records do not independently establish evidence authenticity, provenance, completeness, or legal admissibility. Refer to each project's documentation for its full scope and limitations.
+> **Project scope:** These are independent projects. SOC Sentinel's synthetic evaluation metrics apply to its controlled labelled scenarios and do not establish production detection effectiveness. Its alerts and risk scores are investigative signals, not proof of compromise; asset criticality and attack progression are explicit inputs rather than automatically inferred CLI outputs. KASEVRA provides file-level evidence acquisition and integrity mechanisms. Its hashes, manifests, Merkle proofs, and custody records do not independently establish evidence authenticity, provenance, completeness, or legal admissibility. V3 capabilities are not all exposed through the existing CLI. Refer to each project's documentation for full scope and limitations.
 
 ## Certifications
 
