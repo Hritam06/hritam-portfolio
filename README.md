@@ -16,8 +16,8 @@
     <a href="https://hritam06.github.io/hritam-portfolio/">
       <img src="https://img.shields.io/badge/Live%20Portfolio-Visit-18a6b7" alt="Visit live portfolio">
     </a>
-    <a href="https://github.com/Hritam06/hritam-portfolio/releases/tag/v2.1.0">
-      <img src="https://img.shields.io/badge/release-v2.1.0-216e39" alt="Portfolio release v2.1.0">
+    <a href="https://github.com/Hritam06/hritam-portfolio/releases/tag/v2.2.0">
+      <img src="https://img.shields.io/badge/release-v2.2.0-216e39" alt="Portfolio release v2.2.0">
     </a>
     <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
     <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
@@ -212,13 +212,13 @@ For professional discussions, cybersecurity opportunities, or collaboration:
 
 ## Release history
 
-The current portfolio release is **V2.1.0**.
+The current portfolio release is **V2.2.0**.
 
-- [V2.1.0 — Portfolio release](https://github.com/Hritam06/hritam-portfolio/releases/tag/v2.1.0)
-- [V2.0.0 — Previous release](https://github.com/Hritam06/hritam-portfolio/releases/tag/v2.0.0)
+- [V2.2.0 — Project Showcase Update](https://github.com/Hritam06/hritam-portfolio/releases/tag/v2.2.0)
+- [V2.1.0 — Previous release](https://github.com/Hritam06/hritam-portfolio/releases/tag/v2.1.0)
+- [V2.0.0 — Earlier release](https://github.com/Hritam06/hritam-portfolio/releases/tag/v2.0.0)
 
-See [GitHub Releases](https://github.com/Hritam06/hritam-portfolio/releases) for the release history.
-
+See [GitHub Releases](https://github.com/Hritam06/hritam-portfolio/releases) for the complete release history.
 ## License
 
 All rights reserved. No license is granted for reuse, modification, or redistribution of this repository's contents without prior permission.
